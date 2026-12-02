@@ -1,0 +1,19 @@
+{
+  "patch": "EXAMPLE",
+  "rules_patch": "EXAMPLE",
+  "level": 3,
+  "capacity_bonus": 0,
+  "expected_emblems": {"trait-x": 1},
+  "trait_bonus": {},
+  "targets": {"trait-x": 2},
+  "rules": {
+    "trait-x": {"mode": "units", "breakpoints": [2, 4]},
+    "trait-y": {"mode": "stars", "breakpoints": [3, 5]}
+  },
+  "units": [
+    {"id": "champ-a", "name": "Champ A", "traits": ["trait-x"], "stars": 2, "slots": 1, "unlocked": true, "items": []},
+    {"id": "champ-b", "name": "Champ B", "traits": ["trait-y"], "stars": 2, "slots": 1, "unlocked": true,
+     "items": [{"name": "Emblem X", "emblem_trait": "trait-x"}, {"name": "Item 1"}, {"name": "Item 2"}]},
+    {"id": "champ-c", "name": "Champ C", "traits": ["trait-y"], "stars": 1, "slots": 1, "unlocked": true, "items": []}
+  ]
+}

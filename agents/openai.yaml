@@ -1,0 +1,14 @@
+interface:
+  display_name: Goat TFT
+  short_description: Check meta mới, tính ấn, tư vấn bài và trang bị
+  default_prompt: Dùng $goat-tft kiểm tra patch mới nhất và đề xuất bài tier S; có
+    ấn thì cho một hướng reroll và một hướng Fast 9, tính đủ tộc hệ, đồ và cách chơi.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

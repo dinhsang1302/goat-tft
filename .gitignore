@@ -1,0 +1,5 @@
+# Dữ liệu ván cá nhân không đưa vào repo
+board*.json
+!examples/board_example.json
+__pycache__/
+.DS_Store
